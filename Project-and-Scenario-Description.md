@@ -1,6 +1,6 @@
 # Skyguard - ADS-B-Based Aircraft Awareness and Advisory Alert System for Safer Drone Operations
 
-![](https://github.com/jasdeeprenny/blue-enceladus/tree/main/images/radar.jpg)
+![Radar](https://raw.githubusercontent.com/jasdeeprenny/blue-enceladus/main/images/radar.jpg)
 
 ## Project and Scenario Description
 
